@@ -1,0 +1,286 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #17243b;
+    background: #ffffff;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 7%;
+    background: #101d35;
+    color: white;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo h2 {
+    color: #f4bd50;
+    font-size: 21px;
+}
+
+.logo p {
+    font-size: 11px;
+    color: #dddddd;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #f4bd50;
+}
+
+.header-btn {
+    background: #f4bd50;
+    color: #101d35;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 570px;
+    padding: 100px 7%;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(10, 24, 48, 0.95), rgba(10, 24, 48, 0.55)),
+        url("https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600")
+        center/cover no-repeat;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero h1 span {
+    color: #f4bd50;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #eeeeee;
+}
+
+.primary-btn,
+.secondary-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 5px;
+    margin: 5px 8px 5px 0;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #f4bd50;
+    color: #101d35;
+}
+
+.secondary-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.primary-btn:hover,
+.header-btn:hover {
+    background: #e0a52e;
+}
+
+.secondary-btn:hover {
+    background: white;
+    color: #101d35;
+}
+
+/* SECTION GENERAL */
+section:not(.hero) {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    color: #101d35;
+}
+
+section:not(.hero) > p {
+    color: #667085;
+    margin-bottom: 35px;
+}
+
+/* SKILL DIVISIONS */
+.skills {
+    background: #f5f7fb;
+}
+
+.skill-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.skill-card {
+    background: white;
+    padding: 40px 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    border-bottom: 4px solid #f4bd50;
+    transition: 0.3s;
+}
+
+.skill-card:hover,
+.course-card:hover {
+    transform: translateY(-7px);
+}
+
+.skill-card h3 {
+    color: #101d35;
+    margin-bottom: 15px;
+}
+
+.skill-card p {
+    color: #667085;
+}
+
+/* COURSES */
+.course-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background: #101d35;
+    color: white;
+    padding: 40px 15px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 17px;
+    transition: 0.3s;
+    border-bottom: 4px solid #f4bd50;
+}
+
+/* INSTRUCTOR SECTION */
+.instructors {
+    background: #f5f7fb;
+}
+
+.instructors p {
+    max-width: 650px;
+    margin: 15px auto 30px;
+    color: #667085;
+}
+
+/* CONTACT */
+.contact {
+    background: white;
+}
+
+.contact p {
+    margin: 15px 0 30px;
+    color: #667085;
+}
+
+/* FOOTER */
+footer {
+    background: #101d35;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer h3 {
+    color: #f4bd50;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .skill-container {
+        grid-template-columns: 1fr;
+    }
+
+    .course-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 550px) {
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .course-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    section:not(.hero) {
+        padding: 55px 6%;
+    }
+}
